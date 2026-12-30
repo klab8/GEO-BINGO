@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "三方向を海に囲まれた場所",
+    "hint": "海岸線が半島のように突き出しているところを探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "川が合流している場所",
+    "hint": "川がY字形に交わる部分を拡大してみよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "ダムのある湖",
+    "hint": "山間部の湖にダムの名前が記載されていないか確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "海岸から離れた島",
+    "hint": "本土からおおむね5km以上離れた島を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "山に囲まれた集落",
+    "hint": "等高線に囲まれ、家や集落の名前がある谷間に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "大きな湖",
+    "hint": "都道府県の中に広がる大きな水面を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "砂浜のある海岸",
+    "hint": "海岸線が比較的直線的で、砂浜の表記がある場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "火山",
+    "hint": "山名や火山地形、火口の近辺に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "川が海へ流れ込む河口",
+    "hint": "川を下流へたどり、海と出会う地点を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "湖の中にある島",
+    "hint": "湖の水面をよく見て、小さな陸地を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "湖から流れ出る河川",
+    "hint": "湖の縁から伸びる青い流路に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "海と湖をつなぐ水路",
+    "hint": "海岸近くの湖で外海とつながる水路を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "海を囲む湾",
+    "hint": "海岸線が大きくへこんでいる海域を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "川に囲まれた中州",
+    "hint": "河川の中で水路が分岐して合流する所に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "山の頂上から海が近い場所",
+    "hint": "海岸のすぐ近くに高い山や等高線がないか探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "川が蛇行する場所",
+    "hint": "平野や山間部でS字型に曲がる川を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "細長い半島",
+    "hint": "海へ細く突き出した地形を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "島が集まる海域",
+    "hint": "周辺に複数の島が点在する海域を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "カルデラ地形",
+    "hint": "山地の中央に大きなくぼ地や円形の地形がないか探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "火口湖",
+    "hint": "火山の火口に形成された湖を地形から調べよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "陸繋島",
+    "hint": "砂州や堤のような陸地で本土とつながった元の島を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "潟湖",
+    "hint": "砂州などで海から隔てられた湖に注目しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "扇状地",
+    "hint": "山から平野に出た川の周辺の扇形の地形を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "大きな砂州",
+    "hint": "海岸沿いで水面を隔てる細長い砂の地形を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "リアス海岸",
+    "hint": "細かい入り江と半島が連続する海岸を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "三角州",
+    "hint": "河口付近で川が枝分かれする低地に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "大きな滝",
+    "hint": "山間の川を拡大し「滝」の地名を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "標高1000m以上の山",
+    "hint": "山名の近くにある標高表示を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "自然・地形",
+    "difficulty": "EASY",
+    "title": "大きな盆地",
+    "hint": "山地に囲まれた平らな土地と市街地を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "海峡",
+    "hint": "二つの陸地を隔てる細い海を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "岬",
+    "hint": "海に突き出た先端付近の名前を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "標高2000m以上の峠",
+    "hint": "尾根を越える道路や登山道付近の標高を確認。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "自然・地形",
+    "difficulty": "NORMAL",
+    "title": "湿原",
+    "hint": "地形名や水路、湿地の表記から探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "自然・地形",
+    "difficulty": "HARD",
+    "title": "海岸に沿う急斜面",
+    "hint": "海岸線と等高線の間隔が狭い場所を拡大しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "行き止まりの国道",
+    "hint": "国道番号をたどり、車道が終わる区間や未接続区間を調べよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "海を渡る橋",
+    "hint": "島と本土を結ぶ道路や橋名を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 37,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "名前に動物が入る駅",
+    "hint": "鳥・馬・熊などの漢字が入る駅名を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 38,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "ヘアピンカーブが続く道路",
+    "hint": "標高差の大きい山道で鋭い折り返しを探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 39,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "河川と並行する鉄道",
+    "hint": "谷沿いの鉄道路線と川がしばらく並ぶ部分を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 40,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "空港の滑走路",
+    "hint": "空港名と長く直線的な滑走路を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "鉄道の終着駅",
+    "hint": "線路をたどって、鉄道が終わる駅を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "高速道路のインターチェンジ",
+    "hint": "高速道路と一般道路が交わる出入口を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "大きな鉄道駅",
+    "hint": "複数の線路が集まる駅を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "フェリー乗り場",
+    "hint": "港の地図でフェリーや旅客船の発着地点を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "鉄道が川を渡る鉄橋",
+    "hint": "線路と河川が交差する場所を拡大しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "新幹線が通過するトンネル",
+    "hint": "山地を抜ける新幹線のルートを探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 47,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "道路のループ橋",
+    "hint": "円を描くように高度を変える道路に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "線路が分岐する駅",
+    "hint": "線路が異なる方向へ分かれる駅を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 49,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "島にある空港",
+    "hint": "島の平坦な部分に滑走路を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 50,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "道路と鉄道が並ぶ橋",
+    "hint": "道路・線路が同じ河川や海峡を横断する橋を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 51,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "山の中のトンネル",
+    "hint": "道路や鉄道が急斜面の下を通る区間を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 52,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "海底を通るトンネル",
+    "hint": "海峡の両側を結ぶ鉄道や道路のルートを確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 53,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "県境をまたぐ鉄道路線",
+    "hint": "鉄道路線をたどり、県境線と交差する地点を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 54,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "スイッチバックのある鉄道",
+    "hint": "山間部の線路が折り返す形状を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 55,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "海上に造られた空港",
+    "hint": "人工島など海の上にある滑走路を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 56,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "鉄道路線が円状に走る市街地",
+    "hint": "鉄道路線をたどり、一周できる形状を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 57,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "二つの空港が同じ都道府県にある場所",
+    "hint": "地図を広く見て同じ都道府県内に別々の空港を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 58,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "ロープウェイが通る山",
+    "hint": "等高線が集まる斜面で索道の表記を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 59,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "道の駅",
+    "hint": "幹線道路沿いで道の駅の表記を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 60,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "高速道路のジャンクション",
+    "hint": "高速道路同士が分岐・合流するところに注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 61,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "在来線と新幹線が交わる駅",
+    "hint": "新幹線と在来線が停まる駅を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 62,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "川に沿って走る国道",
+    "hint": "川の流れと並行する国道番号を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 63,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "湖を渡る橋",
+    "hint": "湖の両岸を結ぶ橋を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 64,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "線路が海岸沿いを走る区間",
+    "hint": "崖や砂浜に近接している鉄道路線を拡大しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 65,
+    "category": "道路・交通",
+    "difficulty": "EASY",
+    "title": "名前に方角を含む駅",
+    "hint": "北・南・東・西が入る駅名を探してみよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 66,
+    "category": "道路・交通",
+    "difficulty": "NORMAL",
+    "title": "港につながる鉄道駅",
+    "hint": "海沿いにある駅と港の位置関係を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 67,
+    "category": "道路・交通",
+    "difficulty": "HARD",
+    "title": "都道府県境を越える長いトンネル",
+    "hint": "県境の山地で道路・鉄道のトンネルを探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 68,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "同じ漢字が2回使われている地名",
+    "hint": "「同じ漢字」や繰り返しを示す「々」を含む市町村・集落名を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 69,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "県境付近にある駅",
+    "hint": "県境からおおむね5km以内の駅を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 70,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "別の県にも同じ名前がある町",
+    "hint": "市町村名や地区名を比較して、同名の場所を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 71,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "海に面していない県庁所在地",
+    "hint": "県庁所在地を見つけ、市の領域が海に接していないか確認。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 72,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "飛び地になった市町村の一部",
+    "hint": "市町村境が別の自治体の中で分かれていないか拡大しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 73,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "「山」が入る市町村",
+    "hint": "地図上の市町村名を見て「山」を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 74,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "「川」が入る市町村",
+    "hint": "自治体名に含まれる漢字を見てみよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 75,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "「島」が入る市町村",
+    "hint": "海沿いや離島に限らず、地名を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 76,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "「田」が入る市町村",
+    "hint": "全国を眺め、漢字に着目しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 77,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "「海」が入る市町村",
+    "hint": "海岸線付近や自治体名を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 78,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "ひらがなが入る市名",
+    "hint": "市町村名の表記が漢字だけではない場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 79,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "漢字1文字の市",
+    "hint": "短い市名に注目してみよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 80,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "漢字3文字以上の市名",
+    "hint": "市の文字を除き、地名の漢字を数えてみよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 81,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "都道府県名と同じ名前の市",
+    "hint": "県名・都名・府名と市名を比較してみよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 82,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "都道府県名と異なる県庁所在地",
+    "hint": "県名と県庁のある市名が異なるところを探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 83,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "海に面する村",
+    "hint": "村の境界線を追い、海岸に達しているか確かめよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 84,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "島全体を占める市町村",
+    "hint": "島の行政区画を確認し、島全体が一つの市町村に属している場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 85,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "離島を複数持つ自治体",
+    "hint": "市町村名が同じ複数の島を地図から探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 86,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "数字の漢字が入る市町村名",
+    "hint": "一、二、三、四などが名前に入る場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 87,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "都道府県境に接する市町村",
+    "hint": "市町村境界線と都道府県境界線が重なる部分に注目。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 88,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "三つの都道府県が接する地点",
+    "hint": "都道府県の境界線が集まる地点を拡大しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 89,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "周囲を他の都道府県に囲まれた自治体",
+    "hint": "地図上で自治体が県の本体から離れていないか探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 90,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "方角を表す漢字が入る市町村",
+    "hint": "東・西・南・北のいずれかを含む自治体名を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 91,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "都道府県境を流れる川",
+    "hint": "県境線と河川の流路が一致する部分を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 92,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "湖に面した複数の自治体",
+    "hint": "同じ湖の岸に異なる自治体の境界を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 93,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "湖の中を通る行政界",
+    "hint": "湖の水面に市町村境界線が引かれている場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 94,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "海を隔てて向かい合う異なる都道府県",
+    "hint": "海峡や湾の両側で県名を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 95,
+    "category": "地名・行政区画",
+    "difficulty": "EASY",
+    "title": "岬に近い町の名前",
+    "hint": "岬の地名と周辺の町名を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 96,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "「温泉」が入る地名",
+    "hint": "地図を拡大して温泉地の名前を見つけよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 97,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "県庁所在地にある港",
+    "hint": "県庁のある都市で港の位置を確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 98,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "複数の区に分かれる都市",
+    "hint": "区境と区名を拡大して確認しよう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 99,
+    "category": "地名・行政区画",
+    "difficulty": "NORMAL",
+    "title": "「中央」が入る地名",
+    "hint": "市・区・地区など中央という文字を含む場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  },
+  {
+    "id": 100,
+    "category": "地名・行政区画",
+    "difficulty": "HARD",
+    "title": "海の中に境界線がある自治体",
+    "hint": "内海や港付近で市町村界が水面に続く場所を探そう。",
+    "region": [
+      "全国"
+    ]
+  }
+]
